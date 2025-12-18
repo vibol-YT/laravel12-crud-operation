@@ -13,7 +13,7 @@
                 <p><strong>Detail: </strong>{{ $product->detail }}</p>
             </div>
         </div>
-    </div>
+    </div> 
 </div>
 
 @endsection

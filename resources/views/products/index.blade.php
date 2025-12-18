@@ -15,7 +15,7 @@
                     <thead>
                         <tr class="text-center">
                             <th>ID</th>
-                            <th>Name</th>
+                             <th>Name</th>
                             <th>Detail</th>
                             <th>Action</th>
                         </tr>

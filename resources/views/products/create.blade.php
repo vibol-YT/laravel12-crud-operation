@@ -13,7 +13,7 @@
                 @csrf
 
                 <div class="mt-2">
-                    <label for="name">Name</label>
+                     <label for="name">Name</label>
                     <input
                         type="text"
                         name="name"
